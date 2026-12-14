@@ -1,0 +1,9 @@
+#!/bin/sh
+# Lançador do ARA 413 Eco: compila e roda a partir do código-fonte local.
+set -eu
+ROOT=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+ARA413_ROOT="$ROOT"
+ARA413_CWD="$PWD"
+export ARA413_ROOT ARA413_CWD
+cd "$ROOT"
+exec go run . "$@"
