@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="Logo do ARA 413 Eco">
+  <rect width="240" height="240" rx="36" fill="#171310"/>
+  <rect x="10" y="10" width="220" height="220" rx="28" fill="none" stroke="#4a3a2a" stroke-width="3"/>
+  <circle cx="34" cy="34" r="6" fill="#6b5a44"/><circle cx="206" cy="34" r="6" fill="#6b5a44"/>
+  <circle cx="34" cy="206" r="6" fill="#6b5a44"/><circle cx="206" cy="206" r="6" fill="#6b5a44"/>
+  <!-- luz piloto acesa -->
+  <circle cx="82" cy="92" r="34" fill="#241c14" stroke="#8a6d3b" stroke-width="5"/>
+  <circle cx="82" cy="92" r="23" fill="#f76b15"/>
+  <circle cx="73" cy="82" r="7" fill="#ffffff" fill-opacity="0.6"/>
+  <!-- arcos do eco -->
+  <g fill="none" stroke="#ffb224" stroke-linecap="round">
+    <path d="M128 62 A42 42 0 0 1 128 122" stroke-width="8"/>
+    <path d="M152 44 A68 68 0 0 1 152 140" stroke-width="8" stroke-opacity="0.65"/>
+    <path d="M176 27 A94 94 0 0 1 176 157" stroke-width="8" stroke-opacity="0.35"/>
+  </g>
+  <!-- conector e cabo -->
+  <circle cx="82" cy="176" r="15" fill="#0e0b08" stroke="#8a6d3b" stroke-width="4"/>
+  <circle cx="82" cy="176" r="5" fill="#cbbd97"/>
+  <path d="M82 191 C 82 216, 150 218, 168 196" fill="none" stroke="#46a758" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="172" cy="192" r="12" fill="#0e0b08" stroke="#8a6d3b" stroke-width="4"/>
+  <circle cx="172" cy="192" r="4" fill="#cbbd97"/>
+  <text x="120" y="226" text-anchor="middle" font-family="Courier New, monospace" font-size="17" letter-spacing="4" fill="#cbbd97">ECO · 413</text>
+</svg>
