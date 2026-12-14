@@ -1,0 +1,16 @@
+2026-12-14 08:05:55 [WARN] certificado TLS expira em 12 dias
+2026-12-14 08:33:03 [DEBUG] cache hit na chave a1b2c3d4e5f6a710
+2026-12-14 09:04:44 [WARN] fila de e-mails lenta: 340 itens aguardando há 95 s
+2026-12-14 09:13:23 [DEBUG] cache hit na chave a1b2c3d4e5f6a711
+2026-12-14 09:16:56 [WARN] fila de e-mails lenta: 395 itens aguardando há 116 s
+2026-12-14 09:29:19 [WARN] fila de e-mails lenta: 450 itens aguardando há 137 s
+2026-12-14 09:44:04 [DEBUG] cache hit na chave a1b2c3d4e5f6a712
+2026-12-14 09:49:59 [WARN] fila de e-mails lenta: 505 itens aguardando há 158 s
+2026-12-14 10:09:39 [WARN] fila de e-mails lenta: 560 itens aguardando há 179 s
+2026-12-14 10:17:07 [DEBUG] cache hit na chave a1b2c3d4e5f6a713
+2026-12-14 10:38:58 [WARN] fila de e-mails lenta: 615 itens aguardando há 200 s
+2026-12-14 10:51:21 [FATAL] disco cheio em /var/lib/app/dados.db: 0 bytes livres
+2026-12-14 10:57:27 [FATAL] disco cheio em /var/lib/app/dados.db: 0 bytes livres
+2026-12-14 11:03:33 [WARN] certificado TLS expira em 11 dias
+2026-12-14 11:27:57 [WARN] fila de e-mails lenta: 670 itens aguardando há 221 s
+2026-12-14 11:39:09 [WARN] certificado TLS expira em 10 dias

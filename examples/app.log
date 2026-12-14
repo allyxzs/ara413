@@ -1,0 +1,27 @@
+2026-12-14T08:01:07Z INFO serviço iniciado na porta 8080
+2026-12-14T08:14:38Z ERROR conexão recusada para 10.0.0.5:5432 após 120 ms (tentativa 1)
+2026-12-14T08:20:20Z INFO pedido 8800 confirmado em 42 ms
+2026-12-14T08:47:29Z INFO pedido 8831 confirmado em 51 ms
+2026-12-14T09:02:14Z ERROR conexão recusada para 10.0.0.6:5433 após 157 ms (tentativa 2)
+2026-12-14T09:07:49Z ERROR conexão recusada para 10.0.0.7:5434 após 194 ms (tentativa 3)
+2026-12-14T09:09:03Z ERROR timeout ao gravar pedido 8841 no banco após 3000 ms
+2026-12-14T09:11:17Z ERROR conexão recusada para 10.0.0.8:5435 após 231 ms (tentativa 1)
+2026-12-14T09:15:45Z INFO pedido 8862 confirmado em 60 ms
+2026-12-14T09:18:06Z ERROR conexão recusada para 10.0.0.9:5436 após 268 ms (tentativa 2)
+2026-12-14T09:22:34Z ERROR timeout ao gravar pedido 8858 no banco após 3250 ms
+2026-12-14T09:26:02Z ERROR conexão recusada para 10.0.0.10:5437 após 305 ms (tentativa 3)
+2026-12-14T09:31:37Z ERROR usuário pessoa0@exemplo.com sem permissão para a rota /admin/relatorios
+2026-12-14T09:37:19Z ERROR timeout ao gravar pedido 8875 no banco após 3500 ms
+2026-12-14T09:41:47Z ERROR conexão recusada para 10.0.0.11:5438 após 342 ms (tentativa 1)
+2026-12-14T09:52:04Z INFO pedido 8893 confirmado em 69 ms
+2026-12-14T09:58:46Z ERROR usuário pessoa1@exemplo.com sem permissão para a rota /admin/relatorios
+2026-12-14T10:05:35Z ERROR conexão recusada para 10.0.0.12:5439 após 379 ms (tentativa 2)
+2026-12-14T10:12:24Z ERROR timeout ao gravar pedido 8892 no banco após 3750 ms
+2026-12-14T10:21:27Z INFO pedido 8924 confirmado em 78 ms
+2026-12-14T10:32:44Z ERROR conexão recusada para 10.0.0.13:5440 após 416 ms (tentativa 3)
+2026-12-14T10:44:08Z ERROR timeout ao gravar pedido 8909 no banco após 4000 ms
+2026-12-14T11:08:56Z INFO pedido 8955 confirmado em 87 ms
+2026-12-14T11:19:13Z ERROR usuário pessoa2@exemplo.com sem permissão para a rota /admin/relatorios
+2026-12-14T11:46:22Z ERROR usuário pessoa3@exemplo.com sem permissão para a rota /admin/relatorios
+registro solto sem carimbo nem nível 123
+registro solto sem carimbo nem nível 456
